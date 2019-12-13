@@ -8,4 +8,4 @@ Or by binding a key in the keyboard configuration options.
 
 
 To edit a palette or make a new one, click the cog on an existing palette and select copy, then select the cog again and select edit, a highlight will appear around the swatch you are editing, you can select each swatch in the palette to set the colour.
-https://i.imgur.com/PwO3Jg6.gifv
+![](https://i.imgur.com/PwO3Jg6.gif)
