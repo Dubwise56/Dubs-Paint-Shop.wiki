@@ -20,8 +20,8 @@ From top to bottom:
 - **Current** shows the colour you are painting with, with hex and R/G/B boxes you can type into. Copy and paste works in the hex box.
 - **Palettes** lists every saved palette. The star marks favourites, which sort to the top. The cog opens the palette menu.
 - The colour picker: hue bar on the left, saturation and brightness on the right.
-- **Tools**, top row: paint tool (paints anything), paint walls, paint buildings, paint doors, paint apparel, colour zone.
-- **Tools**, bottom row: eraser (strip paint from things), erase terrain, paint terrain, object eyedropper, pixel eyedropper, cancel paint designations.
+- **Tools**, top row: paint tool (paints anything), paint terrain, paint walls, paint doors, paint buildings, paint apparel.
+- **Tools**, bottom row: eraser (strip paint from things), erase terrain, colour zone, object eyedropper, pixel eyedropper, cancel paint designations.
 
 Drag the window by its title bar; it remembers where you left it.
 
@@ -29,7 +29,7 @@ Drag the window by its title bar; it remembers where you left it.
 
 Pick a colour, pick a tool, then click or drag over the map. Painting a building tints it using the same mask its stuff colour uses, so anything that can be made from stuff or that has a colour of its own can be painted. Buildings without a colour mask will not tint, and the tool leaves them alone.
 
-- **Bed sheets**: hold Ctrl while painting a bed to tint the sheets instead of the frame. This needs the "Tint bed sheets" option on.
+- **Bed sheets**: hold left Ctrl while painting a bed to tint the sheets instead of the frame. This needs the "Tint bed sheets" option on.
 - **Apparel**: use the apparel tool on clothing lying on the map, or in instant mode on a pawn to recolour everything they are wearing.
 - **Terrain**: the terrain tool paints constructed floors and carpet. Painted floors survive being moved on a gravship.
 - **Zones**: the colour zone tool recolours a zone's overlay.
@@ -52,7 +52,7 @@ The cog next to a palette opens its menu.
 
 ![Palette menu](images/palette-menu.png)
 
-- **Copy Palette** makes a new palette from the current one. The built-in palettes cannot be edited directly, so copy one first.
+- **Copy Palette** makes a new palette from this one, which is the way to make a new palette: copy one, then edit the copy.
 - **Edit Palette** puts the palette into edit mode. A highlight shows which swatch you are editing; click a swatch to select it, then pick a colour and it is written into that swatch.
 - **Delete Palette** removes it (you always keep at least one).
 
