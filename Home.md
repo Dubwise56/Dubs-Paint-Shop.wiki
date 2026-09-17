@@ -1,9 +1,11 @@
-Welcome to the Dubs-Paint-Shop wiki!
+Welcome to the Dubs Paint Shop wiki.
 
-If you have enjoyed the content i have added to the game over the years please consider showing support
+- [The Basics](The-Basics) - opening the tool, painting, palettes, job mode and the options.
 
-[![paypal.me/dubwise56](https://i.imgur.com/v2Jk4qf.png)](paypal.me/dubwise56)
+Bug reports and feature requests go on the [issue tracker](https://github.com/Dubwise56/Dubs-Paint-Shop/issues).
 
-[![https://ko-fi.com/T6T6MYO0](https://i.imgur.com/h2zFmKV.png)](https://ko-fi.com/T6T6MYO0)
+If you have enjoyed the content I have added to the game over the years please consider showing support:
 
-[![https://www.patreon.com/dubwise56](https://i.imgur.com/5Szqiqo.png)](https://www.patreon.com/dubwise56)
+- [Ko-fi](https://ko-fi.com/T6T6MYO0)
+- [Patreon](https://www.patreon.com/dubwise56)
+- [PayPal](https://paypal.me/dubwise56)
