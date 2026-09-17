@@ -8,4 +8,3 @@ If you have enjoyed the content I have added to the game over the years please c
 
 - [Ko-fi](https://ko-fi.com/T6T6MYO0)
 - [Patreon](https://www.patreon.com/dubwise56)
-- [PayPal](https://paypal.me/dubwise56)
